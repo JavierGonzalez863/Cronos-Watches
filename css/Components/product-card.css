@@ -1,0 +1,142 @@
+.products__title{
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+    position: relative;
+}
+
+.products__title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #b8860b;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+.products__subtitle {
+    font-size: 1.1rem;
+    color: #555;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.products__search {
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.products__search input {
+    flex: 1;
+    padding: 14px 18px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.products__search input:focus {
+    border-color: #c89b3c;
+}
+
+.products__search-btn {
+    padding: 14px 22px;
+    background-color: #c89b3c;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    min-width: 90px;
+}
+
+.products__search-btn:hover {
+    background-color: #a9812e;
+}
+
+.search-btn {
+    background-color: #c89b3c;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 0 6px 6px 0;
+    transition: 0.3s ease;
+}
+
+.search-btn:hover {
+    background-color: #a9812e;
+}
+
+.product-card{
+    background: var(--clr-light);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,.1);
+    opacity: 1;
+    transform: scale(1);
+    transition: opacity .3s ease, transform .3s ease;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card.hidding {
+    opacity: 0;
+    transform: scale(.95);
+}
+
+.product-card__img{
+    width: 100%;
+    height: 325px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
+
+.product-card__body {
+    padding: 20px;
+    background-color: var(--clr-light);
+}
+
+.product-card__name {
+    font-weight: 650;
+    margin: 10px 0;
+    margin-bottom: 4px;
+}
+
+.product-card__price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--clr-secondary);
+    margin-bottom: 14px;
+}
+
+.product-card__btn {
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    background: var(--clr-primary);
+    color: var(--clr-light);
+    padding: 10px 0;
+    font-size: larger;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.product-card__btn:hover {
+    background: #c49a3a;
+    color: #111;
+}

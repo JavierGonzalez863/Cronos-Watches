@@ -1,0 +1,17 @@
+.header, .footer {
+    padding: 10px 40px;
+}
+
+.products {
+    padding: 40px 20px;
+}
+
+.products__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+    justify-content: cent;
+}

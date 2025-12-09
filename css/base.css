@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --clr-primary: #111;
+    --clr-secondary: #c5a572;
+    --clr-text: #333;
+    --clr-light:#fff;
+    --font-main: "monserrat", sans-serif;
+    --font-title: "Playfair Display", serif;
+}
+h1, h2, h3{
+    font-family: var(--font-title);
+}
+
+body {
+    padding-top: 0;
+    font-family: var(--font-main);
+    background-color: #f5f5f5;
+    color: var(--clr-text);
+}

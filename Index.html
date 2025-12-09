@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronos Watches</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+
+    <link rel="stylesheet" href="css/Components/header.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/Components/hero.css">
+    <link rel="stylesheet" href="css/Components/product-card.css">
+    <link rel="stylesheet" href="css/Components/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    
+    <header class="header">
+        <div class="header__logo">
+            <img src="assets/img/logo.png " alt="Cronos Logo" class="header__logo-img">
+            <span>Cronos Watches</span>
+        </div>
+
+        <nav class="header__nav">
+            <ul class="header__list">
+                <li><a href="#" class="header__cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ----------------------- Panel del Carrito --------------------- -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-panel__header">
+            <h2>Tu carrito</h2>
+            <button class="cart-panel__close" id="closeCartBtn">×</button>
+        </div>
+
+        <div class="cart-panel__items" id="cartItemsContainer">
+        </div>
+
+        <div class="cart-panel__footer">
+            <p class="cart-total">Total: <span id="cartTotal">$0</span></p>
+            <button class="cart-checkout">Finalizar compra</button>
+        </div>
+    </div>
+
+    <!-- -------------------------Hero---------------------------- -->
+
+    <section class="hero">
+        <div class="hero__content">
+            <h1 class="hero__title">Elegancia en cada segundo</h1>
+            <p class="hero__subtitle">Descubre la colección exclusiva de 
+                <span class="hero__brand">Cronos Watches</span></p>
+            <a id="btnScrollProducts" class="hero__btn">Comprar ahora</a>
+        </div>
+    </section>
+
+    <!-- -----------------------Grid de Producto-------------------- -->
+
+      <section id="products" class="products">
+            <h2 class="products__title">Nuestras colecciones</h2> 
+            <p class="product__subtitle">Explora todos nuestros modelos</p>
+
+            <!-- ---------------Buscador--------------- -->
+            <div class="products__search">
+                <input type="text" id="searchInput" placeholder="Buscar productos..." class="search-input"/>
+                <button id="searchBtn" class="products__search-btn">Buscar</button>
+            </div>
+
+            <!-- -----------------Productos------------ -->
+            
+            <div class="products__grid">
+            
+                <!--Producto 1-->
+                <article class="product-card"
+                        data-id="classic"
+                        data-name="Cronos Classic"
+                        data-price="199"
+                        data-img="assets/img/Cronos Classic.jpg">
+
+                    <img src="assets/img/Cronos Classic.jpg" alt="Cronos Classic" class="product-card__img">
+
+                    <div class="product-card__body">
+                        <h3 class="product-card__name">Cronos Classic</h3>
+                        <p class="product-card__price">$199</p>
+                        <button class="product-card__btn">Agregar al carrito</button>
+                    </div>
+                </article>
+
+                  <!--Producto 2-->
+                 <article class="product-card"
+                        data-id="Silver"
+                        data-name="Cronos Silver"
+                        data-price="249"
+                        data-img="assets/img/Cronos Silver.webp">
+
+                    <img src="assets/img/Cronos Silver.webp" alt="Cronos Silver" class="product-card__img">
+                    <div class="product-card__body">
+                        <h3 class="product-card__name">Cronos Silver</h3>
+                        <p class="product-card__price">$249</p>
+                        <button class="product-card__btn">Agregar al carrito</button>
+                    </div>
+                </article>
+
+                  <!--Producto 3-->
+                 <article class="product-card"
+                        data-id="Gold"
+                        data-name="Cronos Gold"
+                        data-price="299"
+                        data-img="assets/img/Cronos Gold.webp">
+
+                    <img src="assets/img/Cronos Gold.webp" alt="Cronos Gold" class="product-card__img">
+                     <div class="product-card__body">
+                    <h3 class="product-card__name">Cronos Gold</h3>
+                    <p class="product-card__price">$299</p>
+                    <button class="product-card__btn">Agregar al carrito</button>
+                    </div>
+                </article>
+
+                  <!--Producto 4-->
+                  <article class="product-card"
+                            data-id="Black"
+                            data-name="Cronos Silver"
+                            data-price="199"
+                            data-img="assets/img/Cronos Black.png">
+
+                        <img src="assets/img/Cronos Black.png" alt="Cronos Black" class="product-card__img">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Cronos Black</h3>
+                            <p class="product-card__price">$199</p>
+                            <button class="product-card__btn">Agregar al carrito</button>
+                        </div>
+                  </article>
+
+                    <!--Producto 5-->
+                    <article class="product-card"
+                            data-id="Rose"
+                            data-name="Cronos Rose"
+                            data-price="300"
+                            data-img="assets/img/Cronos Rose.png">
+
+                        <img src="assets/img/Cronos Rose.png" alt="Cronos Rose" class="product-card__img">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Cronos Rose</h3>
+                            <p class="product-card__price">$300</p>
+                            <button class="product-card__btn">Agregar al carrito</button>
+                        </div>
+                  </article>
+
+                    <!--Producto 6-->
+                     <article class="product-card"
+                            data-id="Steel"
+                            data-name="Cronos Steel"
+                            data-price="290"
+                            data-img="assets/img/Cronos Steel.png">
+
+                        <img src="assets/img/Cronos Steel.png" alt="Cronos Steel" class="product-card__img">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Cronos Steel</h3>
+                            <p class="product-card__price">$290</p>
+                            <button class="product-card__btn">Agregar al carrito</button>
+                        </div>
+                  </article>
+
+            </div>
+        </article>
+
+            </div>
+      </section>
+
+      <!-- -------------------------------Footer------------------------------- -->
+
+      <footer class="footer">
+        <p class="footer__text">@ 2025 Cronos Watches - Todos los derechos reservados</p>
+      </footer>
+
+      <script src="app.js"></script>
+</body>
+</html>
